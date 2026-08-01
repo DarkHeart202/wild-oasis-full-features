@@ -3,7 +3,7 @@ import about1 from "@/public/about-1.jpg";
 import Link from "next/link";
 import { Suspense } from "react";
 import CabinCount from "@/app/_components/CabinCount";
-import Spinner from "@/app/_components/Spinner";
+import about2 from "@/public/about-2.jpg";
 
 export const metadata = {
   title: "About",
@@ -46,10 +46,11 @@ export default function Page() {
 
       <div className="col-span-2 aspect-square relative">
         <Image
-          src="/about-2.jpg"
+          src={about2}
           alt="Family that manages The Wild Oasis"
           className="object-cover"
           fill
+          placeholder="blur"
         />
       </div>
 
